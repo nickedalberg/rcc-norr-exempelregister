@@ -1,0 +1,101 @@
+.formulär-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 1.5rem;
+}
+
+.formulär-kolumner {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.5rem;
+  align-items: start;
+  margin-top: 1rem;
+}
+
+.formulär-kolumn {
+  min-width: 0;
+}
+
+@media (max-width: 768px) {
+  .formulär-kolumner {
+    grid-template-columns: 1fr;
+  }
+}
+
+.flex-align-centrerad {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+}
+
+.flex-justify-centrerad {
+  display: flex;
+  justify-content: center;
+}
+
+.align-center {
+  text-align: center;
+}
+.ta-bort-knapp {
+  margin-left: 0.5rem;
+  border-radius: 6px;
+}
+
+.ta-bort-knapp:hover {
+  color: #ffffff;
+  background-color: #c92a2a;
+}
+
+.lägg-till-knapp {
+  margin: 0.25rem;
+  border-radius: 6px;
+}
+
+.lägg-till-knapp:hover {
+  color: #ffffff;
+  background-color: #2b8a3e;
+}
+
+.label {
+  margin-left: 1rem;
+}
+
+.operationskod {
+  margin-block: 0.5rem;
+}
+
+.flik-knapp {
+  margin: 0.25rem;
+  border-radius: 6px;
+  background-color: #d9e2ec;
+}
+
+.flik-knapp.aktiv {
+  background-color: #243b53;
+  color: #ffffff;
+  font-weight: 600;
+}
+
+.flik-knapp:hover {
+  background-color: #bcccdc;
+}
+
+.flik-knapp.aktiv:hover {
+  background-color: #102a43;
+}
+
+.ogiltigt-fält {
+  border: 2px solid #c92a2a;
+  background-color: #fef2f2;
+}
+
+.hjälptext {
+  margin-top: 0.25rem;
+  font-size: 0.8rem;
+  color: #c92a2a;
+}
+.bekräftelsetext {
+  margin-top: 0.25rem;
+  font-size: 0.8rem;
+  color: #2b8a3e;
+}
